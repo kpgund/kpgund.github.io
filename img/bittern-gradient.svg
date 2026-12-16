@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="98" viewBox="0 0 180 98" role="img" aria-labelledby="title">
+  <title id="title">American bittern hiding in a histogram, bill pointing skyward</title>
+  <defs>
+    <linearGradient id="plumage" gradientUnits="userSpaceOnUse" x1="8.5" x2="171.5" y1="0" y2="0">
+      <stop offset="0" stop-color="#FF675C"/>
+      <stop offset="0.17" stop-color="#FF953D"/>
+      <stop offset="0.33" stop-color="#F8BE43"/>
+      <stop offset="0.47" stop-color="#CDBE54"/>
+      <stop offset="0.63" stop-color="#6EB277"/>
+      <stop offset="0.8" stop-color="#219887"/>
+      <stop offset="1" stop-color="#006C70"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#plumage)">
+    <rect x="8.5" y="76" width="19" height="16" rx="1.6"/>
+    <rect x="32.5" y="55" width="19" height="37" rx="1.6"/>
+    <rect x="56.5" y="23" width="19" height="69" rx="1.6"/>
+    <rect x="80.5" y="6" width="19" height="86" rx="1.6"/>
+    <rect x="128.5" y="55" width="19" height="37" rx="1.6"/>
+    <rect x="152.5" y="76" width="19" height="16" rx="1.6"/>
+  </g>
+  <g fill="url(#plumage)">
+    <path d="M108.5 75 H111.7 L111 89.7 113.8 91 Q114.4 92 113.2 92 H105.7 Q104.6 92 105.3 91 L108.7 89.6 Z M115.8 71 H119 L118.1 89.5 123.6 90.9 Q124.7 92 123.2 92 H115.5 Z"/>
+    <path fill-rule="evenodd" d="M104.5 81 C105.6 75 101.8 64 107 51 C111.2 40.5 111.6 32 111.8 27.5 C110.5 24.3 111.2 21.7 114.1 20.3 L119.1 10.7 117.1 22 C116.3 34 124 45.7 123 60 C122.4 71 117 78.4 110 78.5 Z
+    M114.86 23.6 A1.11 1.11 0 1 0 112.64 23.6 A1.11 1.11 0 1 0 114.86 23.6 Z
+    M116.25 23 C115 35.5 122.5 46.5 114.6 60.4 C119 46 111 35 116.25 23 Z"/>
+  </g>
+</svg>

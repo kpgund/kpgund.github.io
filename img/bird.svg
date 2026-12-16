@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 64">
+  <title>Songbird with a probability density curve over a histogram</title>
+  <path fill="#ff675c" d="m63 14 20 4-19 6z"/>
+  <path fill="#087c7d" d="M30 46 2 58l34-33Z"/>
+  <path fill="#123955" d="M1 49C20 39 23 22 42 20 46-2 71 1 72 18c1 26-15 39-33 36-7-1-11-4-15-7Z"/>
+  <path fill="#ff675c" d="M52 25c6 3 13 1 20-6-1 15-6 27-20 33 6-8 6-19 0-27Z"/>
+  <circle cx="61" cy="14" r="2.8" fill="white"/>
+  <path stroke="#35c3bd" stroke-width="5" d="M23 44v-3m7 3v-9m7 9V27m7 17V35m7 9v-3"/>
+  <path d="M16 38C31 38 29 22 37 22s6 16 21 16" stroke="#ffbf3b" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+</svg>

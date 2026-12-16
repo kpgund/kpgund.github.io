@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 700" fill="none" stroke="#4bb9b0" stroke-width=".9">
+  <defs>
+    <path id="line" d="M-240 120C-160 78-39 100-19-8S41-179 132-151S268-32 353-90S469-239 570-213S710-96 820-160S932-286 1079-247S1204-182 1240-156" />
+    <g id="band">
+      <use xlink:href="#line"/>
+      <use xlink:href="#line" transform="translate(5 15)"/>
+      <use xlink:href="#line" transform="translate(9 30)"/>
+      <use xlink:href="#line" transform="translate(12 45)"/>
+      <use xlink:href="#line" transform="translate(14 60)"/>
+      <use xlink:href="#line" transform="translate(15 75)"/>
+      <use xlink:href="#line" transform="translate(14 90)"/>
+      <use xlink:href="#line" transform="translate(12 105)"/>
+      <use xlink:href="#line" transform="translate(9 120)"/>
+      <use xlink:href="#line" transform="translate(5 135)"/>
+    </g>
+  </defs>
+  <g transform="rotate(-22 400 350)">
+    <use xlink:href="#band" y="-150"/>
+    <use xlink:href="#band"/>
+    <use xlink:href="#band" y="150"/>
+    <use xlink:href="#band" y="300"/>
+    <use xlink:href="#band" y="450"/>
+    <use xlink:href="#band" y="600"/>
+    <use xlink:href="#band" y="750"/>
+    <use xlink:href="#band" y="900"/>
+    <use xlink:href="#band" y="1050"/>
+  </g>
+</svg>

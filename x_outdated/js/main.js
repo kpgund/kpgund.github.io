@@ -19,8 +19,12 @@ jQuery(document).ready(function($) {
           });
 
         $('#nav-toggle').on('click', function (event) {
-            event.preventDefault();
-            $('#main-nav').toggleClass("open");
+                    event.preventDefault();
+                    $('#main-nav').toggleClass("open");
+                });
+
+                $('a[data-toggle="tab"]').on('shown.bs.tab', function () {
+            $('.Modern-Slider').slick('setPosition');
         });
 
 
